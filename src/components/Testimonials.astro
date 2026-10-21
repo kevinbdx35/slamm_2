@@ -5,9 +5,9 @@ const testimonials = [
     name: 'Miguel',
   },
   {
-    quote: "Je pratique le MMA depuis septembre 2024 et ça m'a appris beaucoup de choses sur moi que j'ignorais : le dépassement de soi, la condition physique et le mental. Je me sens bien mieux depuis que j'ai découvert cette pratique qui, depuis mon inscription, m'anime jour et nuit.",
-    excerpt: "Je pratique le MMA depuis septembre 2024 et ça m'a appris beaucoup de choses sur moi que j'ignorais : le dépassement de soi, la condition physique et le mental.",
-    name: 'Florian',
+    quote: "Je viens de commencer mais je peux déjà dire sans crainte de me tromper que c'est un super club. Y'a de la bonne humeur et du respect et ça on aime ❤️",
+    name: 'Maxime B.',
+    source: 'Avis Google',
   },
   {
     quote: "Ce que j'apprécie particulièrement dans ce club, c'est l'équilibre entre exigence et bienveillance. Les entraînements sont structurés, techniques et progressifs, ce qui permet d'évoluer rapidement tout en restant en sécurité. En tant que femme, je me suis immédiatement sentie respectée et pleinement intégrée. L'ambiance est motivante, chacun pousse l'autre à se dépasser, et on sent une vraie cohésion d'équipe. Ici, on ne vient pas seulement s'entraîner, on vient progresser.",
@@ -47,7 +47,7 @@ const [featured, ...others] = [testimonials[2], testimonials[0], testimonials[1]
           )}
           <footer class="quote-author">
             <cite class="author-name">{t.name}</cite>
-            <span class="author-role">Membre du club</span>
+            <span class="author-role">{t.source ?? 'Membre du club'}</span>
           </footer>
         </blockquote>
       ))}
