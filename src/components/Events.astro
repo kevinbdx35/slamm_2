@@ -32,7 +32,6 @@ const stagesCount = EVENTS.filter(
 
 const stats = [
   { num: String(stagesCount), label: 'stages organisés' },
-  { num: '5',  label: 'échanges inter-clubs' },
   { num: '3',  label: 'compétitions' },
   { num: '3',  label: 'médailles No‑Gi' },
   { num: '1',  label: 'victoire MMA interclub' },
@@ -149,7 +148,7 @@ const stats = [
   /* Chiffres : rangée à plat sous un filet */
   .events-stats {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 32px;
     padding-top: 28px;
     border-top: 1px solid var(--border-strong);
@@ -360,7 +359,7 @@ const stats = [
 
   @media (max-width: 900px) {
     .events { padding: 128px 0 80px; }
-    .events-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 80px; }
+    .events-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 80px; }
     .upcoming, .past { margin-bottom: 80px; }
     .upcoming-card.has-thumb { grid-template-columns: minmax(0, 1fr); gap: 28px; }
     .upcoming-thumb { max-width: 440px; }
