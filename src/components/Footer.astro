@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import logo from '../assets/img/logo/slamm.png';
 import { ASSOCONNECT_URLS, SOCIAL_URLS, CONTACT_INFO } from '../config/urls.js';
 const year = new Date().getFullYear();
 ---
@@ -8,8 +10,7 @@ const year = new Date().getFullYear();
     <div class="footer-top">
       <div class="footer-brand">
         <a href="/" class="footer-logo" aria-label="SLAMM, Saint-Lunaire MMA, accueil">
-          <span class="logo-mark">SL</span>
-          <span class="logo-text">SLAMM<small>Saint-Lunaire MMA</small></span>
+          <Image src={logo} alt="" height={64} densities={[1, 2]} class="footer-logo-img" />
         </a>
         <p class="footer-tagline">
           L'excellence du combat<br/>sur la Côte d'Émeraude.
@@ -105,40 +106,11 @@ const year = new Date().getFullYear();
     margin-bottom: 24px;
   }
 
-  .logo-mark {
-    width: 44px;
-    height: 44px;
-    background: var(--g700);
-    color: white;
-    border-radius: var(--r-sm);
-    display: grid;
-    place-items: center;
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 16px;
-    letter-spacing: -0.5px;
-    flex-shrink: 0;
-  }
-
-  /* Même composition que la nav : acronyme + nom complet en sous-titre */
-  .logo-text {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    font-family: var(--font-display);
-    font-size: 19px;
-    font-weight: 800;
-    line-height: 1;
-    color: var(--text);
-    letter-spacing: 0.02em;
-  }
-
-  .logo-text small {
-    font-family: var(--font-body);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-    color: var(--g400);
+  /* Logo officiel, en plus grand que dans la nav */
+  .footer-logo-img {
+    display: block;
+    height: 64px;
+    width: auto;
   }
 
   .footer-tagline {
